@@ -1,0 +1,99 @@
+#12-misol
+#import math
+#a=int(input("a="))
+#b=int(input("b="))
+#c=math.sqrt(a**2+b**2)
+#p=a+b+c
+#print("gepatenuza=", c)
+#print("perimetr=", p)
+
+#13-misol
+#import math
+#r1=int(input("r1="))
+#r2=int(input("r2="))
+#s1=math.pi*r1**2
+#s2=math.pi*r2**2
+#s3=s1-s2
+#print(s1, s2, s3)
+
+#19-misol
+#x1=int(input())
+#x2=int(input())
+#y1=int(input())
+#y2=int(input())
+#a=y2-y1
+#b=x2-x1
+#p=2*(a+b)
+#s=a*b
+#print(p, s)
+
+#20-misol
+#import math
+#x1=int(input())
+#2=int(input())
+#y1=int(input())
+#y2#=int(input())
+#print(masofa)
+
+
+#11-misol
+#import math
+#a=int(input("a="))
+#b=int(input("b="))
+#print("ko'paytma=", a*b)
+#print("|a| =", abs(a))
+#print("|b| =", abs(b))
+#14-misol
+#pi = 3.14
+#L = float(input("L="))
+
+#R = L / (2*pi)
+#S = pi * R*R
+
+#print("R =", R)
+#print("S =", S)
+#15-misol
+#import math
+#pi = 3.14
+
+#S = float(input("S="))
+
+#R = math.sqrt(S/pi)
+#d = 2*R
+
+#print("Radius =", R)
+#print("Diametr =", d)
+#16misol
+#x1 = int(input("x1="))
+#x2 = int(input("x2="))
+
+#print("Masofa =", abs(x2-x1))
+#17misol 
+#A = int(input("A="))
+#B = int(input("B="))
+#C = int(input("C="))
+
+#AC = abs(C-A)
+#BC = abs(C-B)
+
+#print("AC =", AC)
+#print("BC =", BC)
+#print("Yigindi =", AC+BC)
+#18-misol
+#A = int(input("A="))
+#B = int(input("B="))
+#C = int(input("C="))
+
+     # n sonini kiritish
+n = int(input("n ni kiriting: "))
+
+# Bo'sh massiv (ro'yxat) yaratish
+massiv = []
+
+# 2 ning darajalarini hisoblab massivga qo'shish
+#for i in range(n):
+
+#    daraja = 2**i
+ #   massiv.append(daraja)
+# Massiv elementlarini chiqarish
+#print("Hosil bo'lgan massiv:", massiv)
